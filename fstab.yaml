@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/ducqui/eds-damon/main"
+    url: "https://author-p219104-e2263158.adobeaemcloud.com/bin/franklin.delivery/damonew2/eds-damon/main"
     type: "markup"
     suffix: ".html"
